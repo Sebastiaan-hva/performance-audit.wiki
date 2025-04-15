@@ -26,6 +26,7 @@ de eerste keer kreeg ik een error.
 ![image](https://github.com/user-attachments/assets/064c58bd-1e21-4389-84c4-9ebd80fc22a3)
 
 Desktop had 21 passed audits en had grotendeels dezelfde problemen: 
+
 ![image](https://github.com/user-attachments/assets/f4581357-98a3-43a0-bb01-7ed7892f7a24)
 
 
@@ -42,3 +43,35 @@ Op de mobile set 4 keer zo lang is als op de desktop versie. Dit komt door het v
 
 
 ### 2. PageSpeed Insights.
+
+Er zijn wel al gebruikersgegevens van deze site.
+
+mobile:
+
+![image](https://github.com/user-attachments/assets/9200dc10-484f-4d5c-b84e-bc76cc5f013e)
+
+
+desktop:
+
+![image](https://github.com/user-attachments/assets/ed67d1db-4dd4-4628-a4ac-f45f377fa1f9)
+
+
+Uit deze images blijkt ook dat de site iets beter performed op desktop dan op mobile net als uit de eerdere lighthouse test.
+
+
+### 3. WebPageTest.
+
+Note:deze test duurde extreem lang.
+
+screenshot in 2 parts:
+
+<img src="https://github.com/user-attachments/assets/1344609c-cbc3-4e88-bb41-3c9098ac363e" width=400 />
+<img src="https://github.com/user-attachments/assets/5c477f15-5428-4e1c-ac37-76a5a330e9eb" width=400 />
+
+
+![image](https://github.com/user-attachments/assets/28dbb467-f93a-48d6-8e67-edb8468c0169)
+
+
+Deze site maakt gebruikt van extreem veel verschillende assets die allemaal ingeladen moeten worden. en voor de rest zijn het video's.
+de HTMLT/CSS/JS nemen maar een klein deel in van de laadtijd.
+Alle paarse bars zijn images. 
